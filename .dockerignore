@@ -1,0 +1,43 @@
+# Git & CI
+.git/
+.github/
+.gitignore
+.gitattributes
+
+# Docker
+.dockerignore
+Dockerfile
+docker-compose*.yml
+
+# Build artifacts
+**/bin/
+**/obj/
+**/out/
+**/publish/
+
+# Test projects & results
+InventoryManagement.UnitTests/
+InventoryManagement.IntegrationTests/
+**/TestResults/
+**/coverage/
+
+# IDE & editor files
+.vs/
+.vscode/
+.idea/
+**/*.user
+**/*.suo
+**/*.userosscache
+**/*.sln.docstates
+
+# Environment & secrets
+**/.env
+**/.env.*
+
+# Documentation
+**/*.md
+
+# OS & logs
+.DS_Store
+Thumbs.db
+**/*.log
